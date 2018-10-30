@@ -8,18 +8,18 @@ Token Bucket
 1. Redis (提供 production 環境使用)
 2. Memory (提供 unit test 環境使用)
 
-:information_source: 如何選擇合適的後端: 
-
-```
+:question: **如何選擇合適的後端:** 
 此類情境類似搶票系統，須注重 `低延遲 (Low Latency)` 與支援 `高併發 (High Concurrency)`，因此儲存後端採用 In-Memory 資料庫較為適合。常見支援 In-Memory 資料庫有: 
 
+```
 * Redis
 * Memcached
 * MySQL (支援 In-Memory Engine)
 * Mongodb (企業版支援 In-Memory Engine)
-
-注記: MySQL 雖也有提供 In-Memory 儲存引擎，但其處理交易採用 Table Lock 的方式，高併發時可能會有效能上的問題。
 ```
+
+注: MySQL 雖也有提供 In-Memory 儲存引擎，但其處理交易採用 Table Lock 的方式，高併發時可能會有效能上的問題。
+
 
 ### 執行方式:
 

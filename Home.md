@@ -8,8 +8,7 @@ Token Bucket
 1. Redis (提供 production 環境使用)
 2. Memory (提供 unit test 環境使用)
 
-如何選擇儲存後端說明: 此類情境類似搶票系統，須注重 `低延遲 (Low Latency)` 與支援 `高併發 (High Concurrency
-)`，因此儲存後端採用 In-Memory 資料庫較為適合。常見支援 In-Memory 資料庫有: 
+如何選擇儲存後端說明: 此類情境類似搶票系統，須注重 `低延遲 (Low Latency)` 與支援 `高併發 (High Concurrency)`，因此儲存後端採用 In-Memory 資料庫較為適合。常見支援 In-Memory 資料庫有: 
 
 * Redis
 * Memcached

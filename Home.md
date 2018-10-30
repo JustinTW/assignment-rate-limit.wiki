@@ -1,9 +1,9 @@
-## 實做內容:
+## 實作內容:
 
 ### 演算法:
 Token Bucket
 
-### 實做的儲存後端:
+### 已實作的儲存後端:
 
 1. Redis (提供 production 環境使用)
 2. Memory (提供 unit test 環境使用)
@@ -31,4 +31,4 @@ Token Bucket
 ### 額外說明:
 
 實務上，佈署到生產環境 ( Production ) 可能會有多伺服器共同存取 Redis，然而 Redis API 操作在高併發時無法保證交易原子性。
-本次實做依據 Redis 官方說明，自訂 Lua 腳本來存取 Redis 可保證高併發下的原子性。
+本次實作依據 Redis 官方說明，自訂 Lua 腳本來存取 Redis 可保證高併發下的原子性。

@@ -5,15 +5,15 @@ Token Bucket
 
 ### 儲存後端:
 
-1. Redis (提供生產環境使用)
+1. Redis (提供 production 環境使用)
 2. Memory (提供 unit test 環境使用)
 
 ### 執行方式:
 
-`(詳見 README.md)`
-
 1. docker-compose
 2. Makefile (僅在 Linux 環境測試過)
+
+`(詳見 README.md)`
 
 ### 額外說明:
 

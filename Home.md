@@ -1,5 +1,9 @@
 ## 實作內容:
 
+### 線上預覽
+
+[http://ratelimit.justintw.com/](http://ratelimit.justintw.com/)
+
 ### 演算法:
 Token Bucket
 
@@ -27,10 +31,6 @@ Token Bucket
 2. Makefile (僅在 Linux 環境測試過)
 
 `(詳見 README.md)`
-
-### 線上預覽
-
-[http://ratelimit.justintw.com/](http://ratelimit.justintw.com/)
 
 ### 額外說明:
 

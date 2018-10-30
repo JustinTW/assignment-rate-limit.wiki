@@ -18,7 +18,7 @@ Token Bucket
 * Mongodb (企業版支援 In-Memory Engine)
 ```
 
-注: MySQL 雖也有提供 In-Memory 儲存引擎，但其處理交易採用 Table Lock 的方式，高併發時可能會有效能上的問題。
+註: MySQL 雖也有提供 In-Memory 儲存引擎，但其處理交易採用 Table Lock 的方式，高併發時可能會有效能上的問題。
 
 
 ### 執行方式:

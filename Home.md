@@ -13,8 +13,8 @@ Token Bucket
 
 * Redis
 * Memcached
-* MySQL (In-Memory Engine)
-* Mongodb (企業版本)
+* MySQL (支援 In-Memory Engine)
+* Mongodb (企業版支援 In-Memory Engine)
 
 MySQL 雖也有提供 In-Memory 儲存引擎，但其處理交易採用 Table Lock 的方式，高併發時可能會有效能上的問題。
 

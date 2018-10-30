@@ -3,7 +3,7 @@
 ### 演算法:
 Token Bucket
 
-### 儲存後端:
+### 實做的儲存後端:
 
 1. Redis (提供 production 環境使用)
 2. Memory (提供 unit test 環境使用)

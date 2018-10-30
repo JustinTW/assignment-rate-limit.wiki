@@ -3,13 +3,15 @@
 ### 演算法:
 Token Bucket
 
-### 資料結構儲存後端:
+### 儲存後端:
 
 1. Redis (提供生產環境使用)
 2. Memory (提供 unit test 環境使用)
 
 ### 執行方式:
-(詳見 README.md)
+
+`(詳見 README.md)`
+
 1. docker-compose
 2. Makefile (僅在 Linux 環境測試過)
 

@@ -28,6 +28,10 @@ Token Bucket
 
 `(詳見 README.md)`
 
+### 線上預覽
+
+[http://ratelimit.justintw.com/](http://ratelimit.justintw.com/)
+
 ### 額外說明:
 
 實務上，佈署到生產環境 ( Production ) 可能會有多伺服器共同存取 Redis，然而 Redis API 操作在高併發時無法保證交易原子性。

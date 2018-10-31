@@ -14,7 +14,7 @@ Token Bucket
 
 :thinking: **如何選擇資料庫:** 
 
-**Rate Limit** 通常用在**搶票系統**，該情境須滿足`低延遲 (Low Latency)` 與支援`高併發 (High Concurrency)`等特性，因此 In-Memory 資料庫較為適合。常見支援 In-Memory 資料庫有: 
+**Rate Limit** 通常用在**搶票系統**，該情境須滿足`低延遲 (Low Latency)` 與支援`高併發 (High Concurrency)`等特性，因此 In-Memory 資料庫較為適合。常見(支援) In-Memory 資料庫有: 
 
 ```
 * Redis
